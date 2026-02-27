@@ -1,0 +1,12 @@
+{
+  "company_name": "DeepMfg AI",
+  "sector": "ai manufacturing",
+  "market": "Bangalore, India",
+  "stage": "Seed",
+  "founded_year": 2024,
+  "team_size": 8,
+  "funding_to_date": "$500K pre-seed from angel investors",
+  "interview_file": "data/interviews/deepmfg_ai_interview.md",
+  "funding_file": null,
+  "notes": "Focus on quality inspection in automotive parts manufacturing using computer vision"
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "company_name": "Qualitas Technologies",
+    "sector": "AI Manufacturing",
+    "stage": "Series A",
+    "amount_usd": 5000000,
+    "date": "2025-09",
+    "investors": "Accel, Blume Ventures",
+    "city": "Bangalore",
+    "country": "India"
+  },
+  {
+    "company_name": "SixthSense AI",
+    "sector": "AI Manufacturing",
+    "stage": "Seed",
+    "amount_usd": 1200000,
+    "date": "2025-11",
+    "investors": "pi Ventures",
+    "city": "Bangalore",
+    "country": "India"
+  },
+  {
+    "company_name": "Detect Technologies",
+    "sector": "Industrial AI",
+    "stage": "Series B",
+    "amount_usd": 28000000,
+    "date": "2025-06",
+    "investors": "Prosus Ventures, Accel",
+    "city": "Chennai",
+    "country": "India"
+  }
+]
